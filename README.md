@@ -3,22 +3,24 @@
   <img src="https://raw.githubusercontent.com/bmcgee15/bmcgee15/pictures/army.svg" width="100%" alt="Bret McGee. One engineer. An army of AI agents.">
 </picture>
 
-I am a senior software engineer, technical lead and AI engineer with a genuine love and passion for technology, problem-solving and innovation.
+# Hey, I’m Bret.
 
-I’ve been developing software professionally since 2018, getting personally involved in every aspect of the software development life cycle, from the initial idea and design to architecture, development and delivery. I’ve had the privilege of helping build products used by hundreds of globally recognized brands, including Coca-Cola, Adidas, Sephora, Levi’s and Monster, as well as delivering software for the Government of Canada through Deloitte.
+**I like difficult problems, and I love figuring out how things work.**
 
-I have a wicked thirst for knowledge and approach every new challenge with the same curiosity, passion and ferociousness as the last. I am a problem solver at heart, and few things excite me more than exploring what is possible and finding ways to make it a reality.
+I’ve been building software professionally since 2018. I’ve designed products from scratch, rebuilt enterprise platforms, mentored and managed developers, and delivered software for the Government of Canada through Deloitte. 100+ globally recognized brands have used software I helped build.
 
-That passion has naturally led me deep into the world of AI. Much of my independent research and development revolves around building systems that allow teams of AI agents to collaboratively plan, build, test and review software. I believe we’re entering an incredibly exciting chapter in technology, where what an individual or team can accomplish is limited less by resources and more by imagination, knowledge and ambition.
+If there’s something I don’t understand, chances are I’ll build it just to find out how it works. That’s how I ended up with my own custom agent harness, which I use every day, and my own servers to run it on.
 
-I take immense pride in the quality of my work. AI may multiply my capabilities, but my responsibility for the architecture, security and quality of what I build never changes.
+**What I’m exploring**
 
-My goal in life remains the same as when I first entered this industry: to use what I learn to make the world a better place and inspire others to do the same. We are one planet, and I believe technology, creativity and collaboration can help us accomplish incredible things.
+- AI agents that plan, use tools and have their work checked independently
+- Testing models, retrieval, context and MCP integrations
+- Running models locally, and the Kubernetes, hardware and networking underneath
+- Software architecture that is still easy to change years later
 
-I want to never stop learning, never stop creating and never stop challenging what we believe is possible.
+AI is a big part of how I work, but it doesn’t change who is responsible. I still want to understand the code, make good decisions, test the result and stand behind what I ship.
 
-“Whether you think you can or can’t, you are right.”
-
+I never want to stop learning, creating or challenging what I think is possible.
 
 Most of my code lives in private repositories. The story behind it is here: [bretmcgee.com](https://bretmcgee.com) · [Résumé](https://bretmcgee.com/resume) · [LinkedIn](https://www.linkedin.com/in/bretmcgee)
 
