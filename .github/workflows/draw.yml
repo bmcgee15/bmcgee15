@@ -1,0 +1,33 @@
+name: Draw
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: draw
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm test
+      - run: npm run draw
+      # The branch "pictures" only ever holds the newest pictures, so the history stays about the code.
+      - name: Publish
+        run: |
+          git switch --orphan pictures
+          git add --force pictures/army.svg pictures/army-phone.svg
+          git mv pictures/army.svg pictures/army-phone.svg .
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit --quiet --message 'Draw the last year'
+          git push --force origin pictures
